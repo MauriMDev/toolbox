@@ -1,0 +1,12 @@
+{
+  "name": "weekly-reporter",
+  "version": "1.0.0",
+  "description": "Standalone weekly report generator — renders git activity to PDF",
+  "main": "render-report.js",
+  "scripts": {
+    "render": "node render-report.js"
+  },
+  "dependencies": {
+    "puppeteer": "^22.0.0"
+  }
+}
